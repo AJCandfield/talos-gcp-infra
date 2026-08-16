@@ -1,26 +1,13 @@
 # talos-gcp-infra
 
-Portfolio scaffolding for Talos Kubernetes infrastructure on Google Cloud.
+Portfolio direction and future infrastructure-as-code for Talos Kubernetes on Google Cloud.
 
-> **Bootstrap status:** planning and repository scaffolding only. This project creates no GCP resources, buckets, clusters, or cloud state.
+## Intent and approach
 
-## Direction
+This project will describe a declarative GCP tenancy and Talos Kubernetes platform, with reusable Terraform/Terragrunt modules, least-privilege identity, reproducible CI, Flux for workload reconciliation, and SOPS/age for encrypted configuration. A Kamaji or other centralized control-plane arrangement remains a possibility to evaluate.
 
-Read [docs/01-direction-freeze.md](docs/01-direction-freeze.md) for the current direction and unresolved architecture questions. The SOPS/age handling policy is intentionally a placeholder in [docs/sops-age-policy.md](docs/sops-age-policy.md); no secrets are stored here.
+The sibling `tf-repo-management` project manages this public repository's GitHub lifecycle. GitLab is unused for now.
 
-## Layout
+## Current status
 
-- `modules/`: future reusable infrastructure modules.
-- `live/portfolio/`: future Terragrunt entry point.
-- `docs/`: design decisions and security policy placeholders.
-
-## Local checks
-
-Use `mise install` on a fresh machine, then run:
-
-```sh
-terraform fmt -check -recursive
-pre-commit run --all-files
-```
-
-CI runs checks only. Apply operations are deliberately absent from this repository.
+Planning and repository scaffolding only. No GCP resources, projects, billing links, buckets, clusters, credentials, or Terraform applies are included. Open architecture and prerequisite questions are recorded in [docs/01-direction-freeze.md](docs/01-direction-freeze.md); the SOPS/age policy remains a placeholder in [docs/sops-age-policy.md](docs/sops-age-policy.md).
