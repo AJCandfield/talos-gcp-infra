@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: 1.15.8
+      - uses: terraform-linters/setup-tflint@v5
+      - run: terraform fmt -check -recursive
+      - run: tflint --init && tflint --recursive
+      - uses: terraform-docs/gh-actions@v1
+        with:
+          working-dir: modules
+          git-push: "false"
+      - uses: pre-commit/action@v3.0.1

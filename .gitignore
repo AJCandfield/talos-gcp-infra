@@ -1,0 +1,27 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfplan.json
+crash.log
+crash.*.log
+.terragrunt-cache/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+*.age
+*.sops
+secrets.yaml
+secrets.yml
+kubeconfig*
+*.kubeconfig
+talosconfig*
+
+# Tooling
+.DS_Store
