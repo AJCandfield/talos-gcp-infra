@@ -6,7 +6,7 @@ This repository is a portfolio implementation of Talos Linux Kubernetes infrastr
 
 The eventual implementation should favor declarative Terraform/Terragrunt, Talos machine configuration, least-privilege identity, reproducible CI, Flux for workload reconciliation, and encrypted configuration managed with SOPS/age. A Kamaji or other centralized control-plane possibility should be evaluated alongside self-managed Talos control planes.
 
-GitHub repository lifecycle is managed by the sibling `tf-repo-management` project. GitLab is unused for now. No dates have been committed.
+GitHub repository lifecycle is managed by the sibling `tf-repos` project. GitLab is unused for now. No dates have been committed.
 
 ## Required prerequisites before GCP project creation
 

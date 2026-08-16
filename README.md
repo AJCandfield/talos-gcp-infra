@@ -6,7 +6,7 @@ Portfolio direction and future infrastructure-as-code for Talos Kubernetes on Go
 
 This project will describe a declarative GCP tenancy and Talos Kubernetes platform, with reusable Terraform/Terragrunt modules, least-privilege identity, reproducible CI, Flux for workload reconciliation, and SOPS/age for encrypted configuration. A Kamaji or other centralized control-plane arrangement remains a possibility to evaluate.
 
-The sibling `tf-repo-management` project manages this public repository's GitHub lifecycle. GitLab is unused for now.
+The sibling `tf-repos` project manages this public repository's GitHub lifecycle. GitLab is unused for now.
 
 ## Current status
 
