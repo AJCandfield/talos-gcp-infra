@@ -10,7 +10,7 @@ The sibling `tf-repos` project manages this public repository's GitHub lifecycle
 
 ## Current status
 
-Planning and repository scaffolding only. No GCP resources, projects, billing links, buckets, clusters, credentials, or Terraform applies are included. Open architecture and prerequisite questions are recorded in [docs/01-direction-freeze.md](docs/01-direction-freeze.md).
+Planning and repository scaffolding only. No GCP resources, projects, billing links, buckets, clusters, credentials, or Terraform applies are included.
 
 ## Initial platform checklist
 
